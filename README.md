@@ -76,7 +76,7 @@ flowchart TB
 
     classDef basic fill:#172F55,stroke:#4B8FE8,stroke-width:1.5px,color:#FFFFFF
     classDef advanced fill:#30234F,stroke:#A78BFA,stroke-width:1.5px,color:#FFFFFF
-    classDef project fill:#7F1D1D,stroke:#F87171,stroke-width:2.5px,color:#FFFFFF
+    classDef project fill:#166534,stroke:#86EFAC,stroke-width:2.5px,color:#FFFFFF
 
     class A,B,C,D,E,F basic
     class G,H,I,J,K,M,P advanced
