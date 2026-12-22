@@ -72,8 +72,7 @@ flowchart TB
     M --> N
     P --> N
 
-    N["14  |  FINAL RESEARCH PROJECT"]
-    style N min-width:260px
+    N["14  |  FINAL&nbsp;RESEARCH&nbsp;PROJECT"]
 
     classDef basic fill:#172F55,stroke:#4B8FE8,stroke-width:1.5px,color:#FFFFFF
     classDef advanced fill:#30234F,stroke:#A78BFA,stroke-width:1.5px,color:#FFFFFF
