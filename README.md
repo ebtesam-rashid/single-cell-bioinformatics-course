@@ -94,29 +94,29 @@ The advanced topics are shown as branches because they represent different analy
 
 This level introduces the foundations of single-cell RNA-seq analysis and guides students through a complete standard workflow.
 
-| Module | Topic | Main focus | Module README |
-|---|---|---|---|
-| 1 | Dataset discovery, screening and loading | Finding public datasets, understanding study design, inspecting metadata, assessing dataset suitability, understanding count matrices and data formats, and importing data into Seurat. | [README](Level1_Basic/Module01_Dataset_Discovery/README.md) |
-| 2 | Quality control | Evaluating cell and gene quality, calculating QC metrics and identifying low-quality cells and potential doublets. | [README](Level1_Basic/Module02_Quality_Control/README.md) |
-| 3 | Normalization and feature selection | Understanding normalization, variable genes and scaled expression values. | [README](Level1_Basic/Module03_Normalization_Feature_Selection/README.md) |
-| 4 | Data integration and batch correction | Understanding technical variation, merging versus integration and evaluating batch correction. | [README](Level1_Basic/Module04_Integration_Batch_Correction/README.md) |
-| 5 | Dimensionality reduction and clustering | PCA, UMAP, neighbour graphs, clustering algorithms and the influence of analytical parameters. | [README](Level1_Basic/Module05_Dimensionality_Reduction_Clustering/README.md) |
-| 6 | Cell annotation and interpretation | Identifying cell populations using marker genes, cluster marker analysis and reference-based annotation. | [README](Level1_Basic/Module06_Cell_Annotation_Interpretation/README.md) |
+| Module | Topic | Main focus | Module README | Tasks README |
+|---|---|---|---|---|
+| 1 | Dataset discovery, screening and loading | Finding public datasets, understanding study design, inspecting metadata, assessing dataset suitability, understanding count matrices and data formats, and importing data into Seurat. | [README](Level1_Basic/Module01_Dataset_Discovery/README.md) | [Tasks](Level1_Basic/Module01_Dataset_Discovery/tasks/README.md) ([HP Task](Level1_Basic/Module01_Dataset_Discovery/tasks/healthy_samples_task/README.md)) |
+| 2 | Quality control | Evaluating cell and gene quality, calculating QC metrics and identifying low-quality cells and potential doublets. | [README](Level1_Basic/Module02_Quality_Control/README.md) | [Tasks](Level1_Basic/Module02_Quality_Control/tasks/README.md) |
+| 3 | Normalization and feature selection | Understanding normalization, variable genes and scaled expression values. | [README](Level1_Basic/Module03_Normalization_Feature_Selection/README.md) | [Tasks](Level1_Basic/Module03_Normalization_Feature_Selection/tasks/README.md) |
+| 4 | Data integration and batch correction | Understanding technical variation, merging versus integration and evaluating batch correction. | [README](Level1_Basic/Module04_Integration_Batch_Correction/README.md) | [Tasks](Level1_Basic/Module04_Integration_Batch_Correction/tasks/README.md) |
+| 5 | Dimensionality reduction and clustering | PCA, UMAP, neighbour graphs, clustering algorithms and the influence of analytical parameters. | [README](Level1_Basic/Module05_Dimensionality_Reduction_Clustering/README.md) | [Tasks](Level1_Basic/Module05_Dimensionality_Reduction_Clustering/tasks/README.md) |
+| 6 | Cell annotation and interpretation | Identifying cell populations using marker genes, cluster marker analysis and reference-based annotation. | [README](Level1_Basic/Module06_Cell_Annotation_Interpretation/README.md) | [Tasks](Level1_Basic/Module06_Cell_Annotation_Interpretation/tasks/README.md) |
 
 ### Level 2 – Advanced Single-Cell RNA-seq Analysis
 
 This level builds on the basic workflow and introduces specialized computational methods for investigating more complex biological questions.
 
-| Module | Topic | Main focus | Module README |
-|---|---|---|---|
-| 7 | Differential expression analysis | Comparing gene expression between cell populations and biological conditions, including statistical considerations and biological replicates. | [README](Level2_Advanced/Module07_Differential_Expression/README.md) |
-| 8 | Pseudobulk analysis | Sample-level differential expression, pseudobulk aggregation and statistical modelling. | [README](Level2_Advanced/Module08_Pseudobulk_Analysis/README.md) |
-| 9 | Differential abundance analysis | Identifying changes in cell-type composition across biological conditions. | [README](Level2_Advanced/Module09_Differential_Abundance/README.md) |
-| 10 | Trajectory and pseudotime analysis | Investigating cellular transitions, differentiation and potential developmental trajectories. | [README](Level2_Advanced/Module10_Trajectory_Pseudotime/README.md) |
-| 11 | Cell-cell communication | Exploring potential interactions between cell populations using ligand-receptor analysis. | [README](Level2_Advanced/Module11_Cell_Cell_Communication/README.md) |
-| 12 | Tumour-specific and genomic applications | Investigating tumour cell populations and inferring large-scale copy-number variation from gene expression. | [README](Level2_Advanced/Module12_Tumour_Genomic_Applications/README.md) |
-| 13 | Functional and pathway analysis | Interpreting gene signatures and identifying enriched biological processes and pathways. | [README](Level2_Advanced/Module13_Functional_Pathway_Analysis/README.md) |
-| 14 | Integrated research project | Combining multiple analytical approaches to investigate a biological research question. | [README](Final_Research_Project/README.md) |
+| Module | Topic | Main focus | Module README | Tasks README |
+|---|---|---|---|---|
+| 7 | Differential expression analysis | Comparing gene expression between cell populations and biological conditions, including statistical considerations and biological replicates. | [README](Level2_Advanced/Module07_Differential_Expression/README.md) | [Tasks](Level2_Advanced/Module07_Differential_Expression/tasks/README.md) |
+| 8 | Pseudobulk analysis | Sample-level differential expression, pseudobulk aggregation and statistical modelling. | [README](Level2_Advanced/Module08_Pseudobulk_Analysis/README.md) | [Tasks](Level2_Advanced/Module08_Pseudobulk_Analysis/tasks/README.md) |
+| 9 | Differential abundance analysis | Identifying changes in cell-type composition across biological conditions. | [README](Level2_Advanced/Module09_Differential_Abundance/README.md) | [Tasks](Level2_Advanced/Module09_Differential_Abundance/tasks/README.md) |
+| 10 | Trajectory and pseudotime analysis | Investigating cellular transitions, differentiation and potential developmental trajectories. | [README](Level2_Advanced/Module10_Trajectory_Pseudotime/README.md) | [Tasks](Level2_Advanced/Module10_Trajectory_Pseudotime/tasks/README.md) |
+| 11 | Cell-cell communication | Exploring potential interactions between cell populations using ligand-receptor analysis. | [README](Level2_Advanced/Module11_Cell_Cell_Communication/README.md) | [Tasks](Level2_Advanced/Module11_Cell_Cell_Communication/tasks/README.md) |
+| 12 | Tumour-specific and genomic applications | Investigating tumour cell populations and inferring large-scale copy-number variation from gene expression. | [README](Level2_Advanced/Module12_Tumour_Genomic_Applications/README.md) | [Tasks](Level2_Advanced/Module12_Tumour_Genomic_Applications/tasks/README.md) |
+| 13 | Functional and pathway analysis | Interpreting gene signatures and identifying enriched biological processes and pathways. | [README](Level2_Advanced/Module13_Functional_Pathway_Analysis/README.md) | [Tasks](Level2_Advanced/Module13_Functional_Pathway_Analysis/tasks/README.md) |
+| 14 | Integrated research project | Combining multiple analytical approaches to investigate a biological research question. | [README](Final_Research_Project/README.md) | [Tasks](Final_Research_Project/tasks/README.md) |
 
 The curriculum is a working structure and may be refined as lessons and practical analyses are developed. Additional specialized topics may be introduced as the course expands.
 
@@ -144,7 +144,7 @@ Published datasets and methods will be critically evaluated throughout the cours
 1. Install [R](https://cran.r-project.org/). The supported version will be specified in the course materials.
 2. Install the R packages required for each lesson.
 3. Download the course repository and open it in RStudio or your preferred R environment.
-4. Begin with Module 1 in `Level1_Basic/Module01_Dataset_Discovery/`.
+4. Begin with Module 1 in [Level1_Basic/Module01_Dataset_Discovery/README.md](Level1_Basic/Module01_Dataset_Discovery/README.md).
 5. Follow the lessons in sequence, reviewing the explanations and running the code.
 6. Complete the exercises provided with each module.
 
