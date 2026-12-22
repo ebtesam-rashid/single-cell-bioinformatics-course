@@ -31,29 +31,29 @@ The course is organized into two progressive levels:
 The diagram illustrates the progression through the course. Level 1 follows the foundational analysis workflow. After completing it, students can explore the advanced analytical topics in Level 2 and apply relevant methods in the integrated research project.
 
 ```mermaid
-flowchart LR
+flowchart TB
 
-    subgraph LEVEL1["LEVEL 1 — BASIC"]
+    subgraph L1["LEVEL 1  |  BASIC SINGLE-CELL RNA-seq"]
         direction LR
-        A["01<br/>Dataset discovery,<br/>screening and loading"]
+        A["01<br/>Dataset discovery,<br/>screening & loading"]
         B["02<br/>Quality control"]
-        C["03<br/>Normalization and<br/>feature selection"]
-        D["04<br/>Integration and<br/>batch correction"]
-        E["05<br/>Dimensionality reduction<br/>and clustering"]
-        F["06<br/>Cell annotation and<br/>interpretation"]
+        C["03<br/>Normalization &<br/>feature selection"]
+        D["04<br/>Integration &<br/>batch correction"]
+        E["05<br/>Dimensionality reduction<br/>& clustering"]
+        F["06<br/>Cell annotation &<br/>interpretation"]
 
         A --> B --> C --> D --> E --> F
     end
 
-    subgraph LEVEL2["LEVEL 2 — ADVANCED"]
-        direction TB
-        G["07 · Differential expression"]
-        H["08 · Pseudobulk analysis"]
-        I["09 · Differential abundance"]
-        J["10 · Trajectory and pseudotime"]
-        K["11 · Cell-cell communication"]
-        M["12 · Tumour and genomic applications"]
-        P["13 · Functional and pathway analysis"]
+    subgraph L2["LEVEL 2  |  ADVANCED ANALYSIS"]
+        direction LR
+        G["07<br/>Differential<br/>expression"]
+        H["08<br/>Pseudobulk<br/>analysis"]
+        I["09<br/>Differential<br/>abundance"]
+        J["10<br/>Trajectory &<br/>pseudotime"]
+        K["11<br/>Cell-cell<br/>communication"]
+        M["12<br/>Tumour & genomic<br/>applications"]
+        P["13<br/>Functional & pathway<br/>analysis"]
     end
 
     F --> G
@@ -64,7 +64,7 @@ flowchart LR
     F --> M
     F --> P
 
-    G --> N["14<br/>INTEGRATED RESEARCH PROJECT"]
+    G --> N
     H --> N
     I --> N
     J --> N
@@ -72,21 +72,27 @@ flowchart LR
     M --> N
     P --> N
 
-    style LEVEL1 fill:#FFFFFF,stroke:#2563EB,stroke-width:2px,color:#2563EB
-    style LEVEL2 fill:#FFFFFF,stroke:#7C3AED,stroke-width:2px,color:#7C3AED
+    N["14  |  INTEGRATED RESEARCH PROJECT"]
 
-    classDef basic fill:#FFFFFF,stroke:#2563EB,stroke-width:1.5px,color:#2563EB
-    classDef advanced fill:#FFFFFF,stroke:#7C3AED,stroke-width:1.5px,color:#7C3AED
-    classDef project fill:#FFFFFF,stroke:#6D28D9,stroke-width:2.5px,color:#6D28D9
+    classDef basic fill:#172F55,stroke:#4B8FE8,stroke-width:1.5px,color:#FFFFFF
+    classDef advanced fill:#30234F,stroke:#A78BFA,stroke-width:1.5px,color:#FFFFFF
+    classDef project fill:#172F55,stroke:#C4B5FD,stroke-width:2.5px,color:#FFFFFF
 
     class A,B,C,D,E,F basic
     class G,H,I,J,K,M,P advanced
     class N project
+
+    style L1 fill:#0B1424,stroke:#3978C8,stroke-width:2px,color:#93C5FD
+    style L2 fill:#0B1424,stroke:#8B5CF6,stroke-width:2px,color:#C4B5FD
+
+    linkStyle default stroke:#64748B,stroke-width:1.5px
 ```
 
 The advanced topics are shown as branches because they represent different analytical approaches. They do not necessarily need to be performed in one fixed sequence or all applied to every research question.
 
 ### Level 1 – Basic Single-Cell RNA-seq Analysis
+
+This level introduces the foundations of single-cell RNA-seq analysis and guides students through a complete standard workflow.
 
 | Module | Topic | Main focus |
 |---|---|---|
@@ -98,6 +104,8 @@ The advanced topics are shown as branches because they represent different analy
 | 6 | Cell annotation and interpretation | Identifying cell populations using marker genes, cluster marker analysis and reference-based annotation. |
 
 ### Level 2 – Advanced Single-Cell RNA-seq Analysis
+
+This level builds on the basic workflow and introduces specialized computational methods for investigating more complex biological questions.
 
 | Module | Topic | Main focus |
 |---|---|---|
