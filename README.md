@@ -1,166 +1,107 @@
 # Comprehensive Single-Cell RNA-seq Bioinformatics Course
 
-A practical, research-oriented course on single-cell RNA sequencing analysis using **R and Seurat**. The course covers the principles, methods and practical workflows required to analyse and interpret single-cell RNA-seq data, from exploring public datasets to investigating complex biological questions.
+A practical, research-oriented course in single-cell RNA sequencing using **R**. The course combines computational workflows with the biological and statistical reasoning needed to interpret single-cell data.
 
-The course is designed for students and researchers with a background in biology or biomedical sciences who want to develop practical skills in single-cell bioinformatics. Basic familiarity with R is recommended, but previous experience with single-cell analysis is not required.
+## Course Structure
 
-Each lesson explains not only how to perform an analysis, but also why it is needed, how the methods work, which parameters influence the results and how the outputs should be evaluated and interpreted. Lessons combine theoretical explanations, practical R code, expected outputs and exercises.
+<table>
+  <tr>
+    <td align="center" style="border: 2px solid #2563EB; border-radius: 8px; padding: 14px;">
+      <strong style="color:#2563EB;">LEVEL 1 — BASIC</strong><br/>
+      Modules 01–06<br/>
+      Dataset discovery, preprocessing, dimensionality reduction, clustering and cell annotation
+    </td>
+  </tr>
+  <tr>
+    <td align="center" style="border: 2px solid #7C3AED; border-radius: 8px; padding: 14px;">
+      <strong style="color:#7C3AED;">LEVEL 2 — ADVANCED</strong><br/>
+      Modules 07–13<br/>
+      Differential analysis, biological interpretation and advanced single-cell applications
+    </td>
+  </tr>
+  <tr>
+    <td align="center" style="border: 2px solid #16A34A; border-radius: 8px; padding: 14px;">
+      <strong style="color:#16A34A;">FINAL RESEARCH PROJECT</strong><br/>
+      Module 14<br/>
+      Apply the course workflow to an independent biological question
+    </td>
+  </tr>
+</table>
 
-The core course focuses on R and Seurat. Python and Scanpy may be introduced later as an optional extension.
+## Course Outline
 
-## Before you start
+### Level 1 — Basic
 
-Some background knowledge will help you get the most out of the course:
-
-- **Biology:** Basic understanding of genes, gene expression, cell types and biological samples.
-- **Coding:** Basic familiarity with R is recommended. Previous experience with single-cell analysis is not required.
-- **Statistics:** Basic concepts such as averages, variation, statistical testing and biological replicates will be useful.
-- **Computer:** A computer capable of running R and Seurat is required. Some advanced analyses may require additional memory and computational resources.
-
-The lessons can also be reviewed directly on GitHub. To reproduce the analyses, follow the installation instructions and run the code in the specified order.
-
-## Course structure
-
-The course is organized into two progressive levels:
-
-- **Level 1 – Basic Single-Cell RNA-seq Analysis:** Covers the foundations and standard workflow, from dataset exploration and quality control to clustering and cell annotation.
-- **Level 2 – Advanced Single-Cell RNA-seq Analysis:** Introduces specialized methods for investigating gene expression, cellular composition, cell states, cellular interactions and complex biological questions.
-
-### Course workflow overview
-
-The diagram illustrates the progression through the course. Level 1 follows the foundational analysis workflow. After completing it, students can explore the advanced analytical topics in Level 2 and apply relevant methods in the integrated research project.
-
-```mermaid
-flowchart TB
-
-    subgraph L1["LEVEL 1  |  BASIC SINGLE-CELL RNA-seq"]
-        direction LR
-        A["01<br/>Dataset discovery,<br/>screening & loading"]
-        B["02<br/>Quality control"]
-        C["03<br/>Normalization &<br/>feature selection"]
-        D["04<br/>Integration &<br/>batch correction"]
-        E["05<br/>Dimensionality reduction<br/>& clustering"]
-        F["06<br/>Cell annotation &<br/>interpretation"]
-
-        A --> B --> C --> D --> E --> F
-    end
-
-    subgraph L2["LEVEL 2  |  ADVANCED ANALYSIS"]
-        direction LR
-        G["07<br/>Differential<br/>expression"]
-        H["08<br/>Pseudobulk<br/>analysis"]
-        I["09<br/>Differential<br/>abundance"]
-        J["10<br/>Trajectory &<br/>pseudotime"]
-        K["11<br/>Cell-cell<br/>communication"]
-        M["12<br/>Tumour & genomic<br/>applications"]
-        P["13<br/>Functional & pathway<br/>analysis"]
-    end
-
-    F --> G
-    F --> H
-    F --> I
-    F --> J
-    F --> K
-    F --> M
-    F --> P
-
-    G --> N
-    H --> N
-    I --> N
-    J --> N
-    K --> N
-    M --> N
-    P --> N
-
-    N["14  |  FINAL&nbsp;RESEARCH&nbsp;PROJECT"]
-
-    classDef basic fill:#172F55,stroke:#4B8FE8,stroke-width:1.5px,color:#FFFFFF
-    classDef advanced fill:#30234F,stroke:#A78BFA,stroke-width:1.5px,color:#FFFFFF
-    classDef project fill:#166534,stroke:#86EFAC,stroke-width:2.5px,color:#FFFFFF
-
-    class A,B,C,D,E,F basic
-    class G,H,I,J,K,M,P advanced
-    class N project
-
-    style L1 fill:#0B1424,stroke:#3978C8,stroke-width:2px,color:#93C5FD
-    style L2 fill:#0B1424,stroke:#8B5CF6,stroke-width:2px,color:#C4B5FD
-
-    linkStyle default stroke:#64748B,stroke-width:1.5px
-```
-
-The advanced topics are shown as branches because they represent different analytical approaches. They do not necessarily need to be performed in one fixed sequence or all applied to every research question.
-
-### Level 1 – Basic Single-Cell RNA-seq Analysis
-
-This level introduces the foundations of single-cell RNA-seq analysis and guides students through a complete standard workflow.
-
-| Module | Topic | Main focus |
+| Module | Topic | Materials |
 |---|---|---|
-| 1 | Dataset discovery, screening and loading | Finding public datasets, understanding study design, inspecting metadata, assessing dataset suitability, understanding count matrices and data formats, and importing data into Seurat. |
-| 2 | Quality control | Evaluating cell and gene quality, calculating QC metrics and identifying low-quality cells and potential doublets. |
-| 3 | Normalization and feature selection | Understanding normalization, variable genes and scaled expression values. |
-| 4 | Data integration and batch correction | Understanding technical variation, merging versus integration and evaluating batch correction. |
-| 5 | Dimensionality reduction and clustering | PCA, UMAP, neighbour graphs, clustering algorithms and the influence of analytical parameters. |
-| 6 | Cell annotation and interpretation | Identifying cell populations using marker genes, cluster marker analysis and reference-based annotation. |
+| 01 | Dataset discovery, screening and loading | [Module 01](module01.md) · [Healthy samples task](module01_healthy_samples_task.md) |
+| 02 | Quality control | To be developed |
+| 03 | Normalization and feature selection | To be developed |
+| 04 | Data integration and batch correction | To be developed |
+| 05 | Dimensionality reduction and clustering | To be developed |
+| 06 | Cell annotation and interpretation | To be developed |
 
-### Level 2 – Advanced Single-Cell RNA-seq Analysis
+### Level 2 — Advanced
 
-This level builds on the basic workflow and introduces specialized computational methods for investigating more complex biological questions.
-
-| Module | Topic | Main focus |
+| Module | Topic | Materials |
 |---|---|---|
-| 7 | Differential expression analysis | Comparing gene expression between cell populations and biological conditions, including statistical considerations and biological replicates. |
-| 8 | Pseudobulk analysis | Sample-level differential expression, pseudobulk aggregation and statistical modelling. |
-| 9 | Differential abundance analysis | Identifying changes in cell-type composition across biological conditions. |
-| 10 | Trajectory and pseudotime analysis | Investigating cellular transitions, differentiation and potential developmental trajectories. |
-| 11 | Cell-cell communication | Exploring potential interactions between cell populations using ligand-receptor analysis. |
-| 12 | Tumour-specific and genomic applications | Investigating tumour cell populations and inferring large-scale copy-number variation from gene expression. |
-| 13 | Functional and pathway analysis | Interpreting gene signatures and identifying enriched biological processes and pathways. |
-| 14 | Integrated research project | Combining multiple analytical approaches to investigate a biological research question. |
+| 07 | Differential expression | To be developed |
+| 08 | Pseudobulk analysis | To be developed |
+| 09 | Differential abundance | To be developed |
+| 10 | Trajectory and pseudotime analysis | To be developed |
+| 11 | Cell–cell communication | To be developed |
+| 12 | Tumour-specific and genomic applications | To be developed |
+| 13 | Functional and pathway analysis | To be developed |
+| 14 | Final Research Project | To be developed |
 
-The curriculum is a working structure and may be refined as lessons and practical analyses are developed. Additional specialized topics may be introduced as the course expands.
+## Getting Started
 
-The detailed curriculum and lesson descriptions are provided in [COURSE_OUTLINE.md](COURSE_OUTLINE.md).
+### Requirements
 
-## Main teaching dataset
+- R (recent stable release)
+- RStudio or another R development environment
+- An internet connection for downloading public datasets
+- Basic familiarity with R objects, functions and data frames
 
-The initial practical dataset is **GSE181294**, a published human prostate cancer study combining single-cell RNA sequencing and spatial transcriptomic analyses.
+Packages are introduced and installed as they are needed in each module. The course uses R; Python lessons and Python environments are not part of this repository.
 
-**Reference paper:**
+### How to use the course
 
-Hirz T. et al. (2023). *Dissecting the immune suppressive human prostate tumor microenvironment via integrated single-cell and spatial transcriptomic analyses*. Nature Communications, 14, 663.
+1. Read the relevant module document before running its script.
+2. Follow the code in sequence and inspect the output after each major step.
+3. Keep the original downloaded data unchanged.
+4. Save derived tables and figures in the `results/` directory.
+5. Complete the exercises and record decisions that affect interpretation.
 
-- [Published paper – Nature Communications](https://www.nature.com/articles/s41467-023-36325-2)
-- [Public dataset – GEO GSE181294](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE181294)
+## Main Practical Dataset
 
-Four matched tumour–adjacent-normal pairs (PCA17, PCA19, PCA20 and PCA22) are used for the main practical analyses. Five HP-labelled samples (HP0–HP4) are reserved for a student screening exercise.
+The first practical module uses the public prostate cancer single-cell RNA-seq dataset **GSE181294**.
 
-The dataset provides an opportunity to work with real published data and examine how experimental design, sample metadata, preprocessing and biological variation influence single-cell analyses.
+- [GEO series GSE181294](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE181294)
+- [Associated publication](https://www.nature.com/articles/s41467-023-36325-2)
 
-Published datasets and methods will be critically evaluated throughout the course. Particular attention will be given to distinguishing raw sequencing data from processed count matrices and understanding which preprocessing steps can and cannot be reproduced using publicly available files.
+The main teaching analysis focuses on four patient-matched tumour and adjacent-normal pairs (eight samples). The separate healthy-sample task uses the HP-labelled samples and asks students to inspect their metadata and apply a comparable descriptive workflow. These HP-labelled samples should not automatically be interpreted as healthy controls without checking the original study metadata.
 
-## Getting started
+## Repository Contents
 
-1. Install [R](https://cran.r-project.org/). The supported version will be specified in the course materials.
-2. Install the R packages required for each lesson.
-3. Download the course repository and open it in RStudio or your preferred R environment.
-4. Begin with Module 1 in `modules/01_dataset_discovery_screening/`.
-5. Follow the lessons in sequence, reviewing the explanations and running the code.
-6. Complete the exercises provided with each module.
+| Directory / File | Description |
+|---|---|
+| [`data/`](data/) | Downloaded datasets, processed data and dataset documentation. |
+| [`scripts/`](scripts/) | R scripts used for practical demonstrations and analyses. |
+| [`results/`](results/) | Tables and figures generated during the course. |
+| [`module01.md`](module01.md) | Module 01 — Dataset discovery, screening and loading. |
+| [`module01_healthy_samples_task.md`](module01_healthy_samples_task.md) | Student task — applying the workflow to the HP-labelled samples. |
+| [`README.md`](README.md) | Course overview, structure and getting-started instructions. |
 
-Dataset download instructions and scripts are provided in the repository. Large raw data files and intermediate analysis objects are not stored directly in GitHub.
+## Learning Approach
 
-## Important notes
+The course is designed to explain not only **how** to run an analysis, but also:
 
-- **Understand the data before analysing it.** Dataset selection, sample metadata, experimental design and preprocessing history are important parts of the analysis.
-- **Evaluate analytical decisions.** Quality-control thresholds, normalization methods, integration settings and clustering parameters can influence the results.
-- **Distinguish cells from biological replicates.** Patients or donors, rather than individual cells, are the biological replicates for sample-level statistical inference.
-- **Interpret results biologically.** Computational outputs should be evaluated using biological knowledge, appropriate markers and statistical evidence.
-- **Understand methodological limitations.** Computational predictions and associations should not automatically be interpreted as proof of biological mechanisms.
+- why each analytical step is performed;
+- what the underlying methods do;
+- which parameters influence the results;
+- how to inspect and interpret outputs;
+- what assumptions and limitations should be considered; and
+- how to make the workflow reproducible.
 
-## Repository organization
-
-The repository is organized by modules, with separate folders for lessons, scripts, exercises and supporting materials. Data and generated results are maintained separately from the teaching materials.
-
-See [STRUCTURE.md](STRUCTURE.md) for details.
-
+Modules will be added as their teaching materials and practical analyses are finalized.

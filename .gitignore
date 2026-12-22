@@ -1,0 +1,13 @@
+# Local data and generated outputs
+data/raw/*
+data/processed/*
+results/figures/*
+results/tables/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!results/figures/.gitkeep
+!results/tables/.gitkeep
+
+.Rhistory
+.RData
+.Rproj.user/
