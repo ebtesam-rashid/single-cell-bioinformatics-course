@@ -23,36 +23,48 @@ The lessons can also be reviewed directly on GitHub. To reproduce the analyses, 
 
 The course is organized into two progressive levels:
 
-- **Level 1 – Basic Single-Cell RNA-seq Analysis:** Covers the foundations and complete standard workflow, from dataset exploration and quality control to clustering and cell annotation.
-- **Level 2 – Advanced Single-Cell RNA-seq Analysis:** Builds on these foundations and introduces specialized methods for investigating gene expression, cellular composition, cell states, cellular interactions and complex biological questions.
+- **Level 1 – Basic Single-Cell RNA-seq Analysis:** Covers the foundations and standard workflow, from dataset exploration and quality control to clustering and cell annotation.
+- **Level 2 – Advanced Single-Cell RNA-seq Analysis:** Introduces specialized methods for investigating gene expression, cellular composition, cell states, cellular interactions and complex biological questions.
 
-### Course overview
+### Course workflow overview
+
+The diagram illustrates the progression through the course. Level 1 follows the foundational analysis workflow. After completing it, students can explore the advanced analytical topics in Level 2 and apply relevant methods in the integrated research project.
 
 ```mermaid
-flowchart TB
-    subgraph L1["LEVEL 1 — BASIC SINGLE-CELL RNA-seq ANALYSIS"]
+flowchart LR
+
+    subgraph LEVEL1["LEVEL 1 — BASIC"]
         direction LR
-        A["1. Dataset discovery,<br/>screening and loading"] --> B["2. Quality control"]
-        B --> C["3. Normalization and<br/>feature selection"]
-        C --> D["4. Integration and<br/>batch correction"]
-        D --> E["5. Dimensionality reduction<br/>and clustering"]
-        E --> F["6. Cell annotation<br/>and interpretation"]
+        A["01<br/>Dataset discovery,<br/>screening and loading"]
+        B["02<br/>Quality control"]
+        C["03<br/>Normalization and<br/>feature selection"]
+        D["04<br/>Integration and<br/>batch correction"]
+        E["05<br/>Dimensionality reduction<br/>and clustering"]
+        F["06<br/>Cell annotation and<br/>interpretation"]
+
+        A --> B --> C --> D --> E --> F
     end
 
-    L1 --> L2
-
-    subgraph L2["LEVEL 2 — ADVANCED SINGLE-CELL RNA-seq ANALYSIS"]
-        direction LR
-        G["7. Differential<br/>expression"]
-        H["8. Pseudobulk<br/>analysis"]
-        I["9. Differential<br/>abundance"]
-        J["10. Trajectory and<br/>pseudotime"]
-        K["11. Cell-cell<br/>communication"]
-        M["12. Tumour and genomic<br/>applications"]
-        P["13. Functional and<br/>pathway analysis"]
+    subgraph LEVEL2["LEVEL 2 — ADVANCED"]
+        direction TB
+        G["07 · Differential expression"]
+        H["08 · Pseudobulk analysis"]
+        I["09 · Differential abundance"]
+        J["10 · Trajectory and pseudotime"]
+        K["11 · Cell-cell communication"]
+        M["12 · Tumour and genomic applications"]
+        P["13 · Functional and pathway analysis"]
     end
 
-    G --> N["14. Integrated Research Project"]
+    F --> G
+    F --> H
+    F --> I
+    F --> J
+    F --> K
+    F --> M
+    F --> P
+
+    G --> N["14<br/>INTEGRATED RESEARCH PROJECT"]
     H --> N
     I --> N
     J --> N
@@ -60,29 +72,21 @@ flowchart TB
     M --> N
     P --> N
 
-    style L1 fill:#FFFFFF,stroke:#2563EB,stroke-width:2px,color:#2563EB
-    style L2 fill:#FFFFFF,stroke:#7C3AED,stroke-width:2px,color:#7C3AED
+    style LEVEL1 fill:#FFFFFF,stroke:#2563EB,stroke-width:2px,color:#2563EB
+    style LEVEL2 fill:#FFFFFF,stroke:#7C3AED,stroke-width:2px,color:#7C3AED
 
-    style A fill:#FFFFFF,stroke:#2563EB,color:#2563EB
-    style B fill:#FFFFFF,stroke:#2563EB,color:#2563EB
-    style C fill:#FFFFFF,stroke:#2563EB,color:#2563EB
-    style D fill:#FFFFFF,stroke:#2563EB,color:#2563EB
-    style E fill:#FFFFFF,stroke:#2563EB,color:#2563EB
-    style F fill:#FFFFFF,stroke:#2563EB,color:#2563EB
+    classDef basic fill:#FFFFFF,stroke:#2563EB,stroke-width:1.5px,color:#2563EB
+    classDef advanced fill:#FFFFFF,stroke:#7C3AED,stroke-width:1.5px,color:#7C3AED
+    classDef project fill:#FFFFFF,stroke:#6D28D9,stroke-width:2.5px,color:#6D28D9
 
-    style G fill:#FFFFFF,stroke:#7C3AED,color:#7C3AED
-    style H fill:#FFFFFF,stroke:#7C3AED,color:#7C3AED
-    style I fill:#FFFFFF,stroke:#7C3AED,color:#7C3AED
-    style J fill:#FFFFFF,stroke:#7C3AED,color:#7C3AED
-    style K fill:#FFFFFF,stroke:#7C3AED,color:#7C3AED
-    style M fill:#FFFFFF,stroke:#7C3AED,color:#7C3AED
-    style P fill:#FFFFFF,stroke:#7C3AED,color:#7C3AED
-    style N fill:#FFFFFF,stroke:#6D28D9,stroke-width:2px,color:#6D28D9
+    class A,B,C,D,E,F basic
+    class G,H,I,J,K,M,P advanced
+    class N project
 ```
 
-### Level 1 – Basic Single-Cell RNA-seq Analysis
+The advanced topics are shown as branches because they represent different analytical approaches. They do not necessarily need to be performed in one fixed sequence or all applied to every research question.
 
-This level introduces the foundations of single-cell RNA-seq analysis and guides students through a complete standard workflow.
+### Level 1 – Basic Single-Cell RNA-seq Analysis
 
 | Module | Topic | Main focus |
 |---|---|---|
@@ -91,11 +95,9 @@ This level introduces the foundations of single-cell RNA-seq analysis and guides
 | 3 | Normalization and feature selection | Understanding normalization, variable genes and scaled expression values. |
 | 4 | Data integration and batch correction | Understanding technical variation, merging versus integration and evaluating batch correction. |
 | 5 | Dimensionality reduction and clustering | PCA, UMAP, neighbour graphs, clustering algorithms and the influence of analytical parameters. |
-| 6 | Cell annotation and interpretation | Identifying cell populations using marker genes, differential expression and reference-based annotation. |
+| 6 | Cell annotation and interpretation | Identifying cell populations using marker genes, cluster marker analysis and reference-based annotation. |
 
 ### Level 2 – Advanced Single-Cell RNA-seq Analysis
-
-This level builds on the basic workflow and introduces specialized computational methods for investigating more complex biological questions.
 
 | Module | Topic | Main focus |
 |---|---|---|
@@ -127,7 +129,7 @@ Four matched tumour–adjacent-normal pairs (PCA17, PCA19, PCA20 and PCA22) are 
 
 The dataset provides an opportunity to work with real published data and examine how experimental design, sample metadata, preprocessing and biological variation influence single-cell analyses.
 
-Published datasets and methods will be critically evaluated throughout the course. Particular attention will be given to distinguishing raw sequencing data from processed count matrices and understanding which preprocessing steps can and cannot be reproduced using the publicly available files.
+Published datasets and methods will be critically evaluated throughout the course. Particular attention will be given to distinguishing raw sequencing data from processed count matrices and understanding which preprocessing steps can and cannot be reproduced using publicly available files.
 
 ## Getting started
 
