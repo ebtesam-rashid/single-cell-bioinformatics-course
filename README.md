@@ -164,6 +164,3 @@ The repository is organized by modules, with separate folders for lessons, scrip
 
 See [STRUCTURE.md](STRUCTURE.md) for details.
 
-## Reference course
-
-The organization and concise lesson presentation are informed by [Noah Fereydouni's single-cell-course](https://github.com/Noahfereydouni/single-cell-course). This course is independently developed, with a different dataset, curriculum, scope and teaching materials.
