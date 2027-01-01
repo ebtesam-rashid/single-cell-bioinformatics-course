@@ -34,10 +34,8 @@ Module01_Dataset_Discovery/
 ├── scripts/
 │
 ├── results/
-│   ├── figures/
-│   └── tables/
-│
-└── README.md
+    ├── figures/
+    └── tables/
 ```
 
 Each directory has a specific purpose:
