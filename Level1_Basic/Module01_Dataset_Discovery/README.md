@@ -98,3 +98,5 @@ By completing this task, you should have independently applied the expression-da
 You should be able to compare the sample-level cell-type composition patterns across HP0–HP4 and identify differences between individual samples.
 
 Remember that this is a descriptive analysis. Differences in cell-type percentages do not establish statistically significant differences in cell abundance.
+
+Save your analysis as an R Markdown (.Rmd) file so that your code, results, and figures are documented together and can be reproduced later.
