@@ -46,7 +46,7 @@ Dataset information:
 - Technology: 10x Genomics single-cell RNA sequencing
 - Tissue: Human prostate tissue
 
-The study includes prostate tumour samples, matched adjacent-normal tissues and five samples labelled HP0–HP4.
+The study includes prostate tumour samples, matched adjacent-normal tissues and five Normal samples labelled HP0–HP4.
 
 ### 1.2 Study design and sample selection
 
